@@ -1,0 +1,139 @@
+body {
+    border: 3px solid black;
+    width: 1280px;
+    margin: 0 auto;
+}
+
+header {
+    border: 2px solid blue;
+    height: 150px;
+    margin: 10px 5px 0 5px;
+}
+
+#toplinks {
+    height: 35px;
+    background-color: black;
+    text-align: right;
+}
+
+#toplinks ul {
+    list-style-type: none;
+    margin: 0;
+    padding-top: 7px;
+}
+
+#toplinks ul li {
+    display: inline;
+}
+
+#toplinks ul li a {
+    color: white;
+    text-decoration: none;
+    padding: 5px;
+}
+
+#logo {
+    float: left;
+    margin: 45px 0 0 15px;
+}
+
+#logo a {
+    color: #1769aa;
+    font-size: 24px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+#search {
+    display: inline-block;
+    margin-left: 100px;
+    margin-top: 30px;
+}
+
+#search form input {
+    height: 35px;
+}
+
+#Go {
+    background-color: blue;
+    color: white;
+    font-size: 16px;
+    width: 50px;
+    font-weight: bold;
+}
+
+#Go:hover {
+    background-color: crimson;
+    font-family: cursive;
+}
+
+#cart {
+    float: right;
+    margin-top: 20px;
+}
+
+.add-to-cart {
+    display: inline-block;
+    background-color: #1769aa;
+    color: white;
+    padding: 8px 10px;
+    border-radius: 4px;
+    text-decoration: none;
+}
+
+.add-to-cart:hover {
+    background-color: crimson;
+}
+
+nav {
+    background-color: lightgray;
+    margin: 10px;
+}
+
+nav ul {
+    list-style-type: none;
+    text-align: center;
+    margin: 0;
+}
+
+nav ul li {
+    display: inline;
+}
+
+nav ul li a {
+    display: inline-block;
+    width: 130px;
+    color: black;
+    text-decoration: none;
+    padding: 6px;
+}
+
+nav ul li a:hover {
+    background-color: blue;
+    color: white;
+}
+
+#leftform {
+    float: left;
+    margin-left: 10px;
+}
+
+#rightform {
+    float: right;
+    margin-right: 10px;
+}
+
+article table {
+    margin: auto;
+}
+
+table tr td {
+    text-align: center;
+    border: 2px solid black;
+}
+
+.price {
+    color: steelblue;
+    font-weight: bold;
+    font-size: 17px;
+}
